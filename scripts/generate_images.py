@@ -48,7 +48,7 @@ def build_prompt(user_prompt: str, mode: str) -> str:
     return prefix + user_prompt
 
 
-IMAGE_MODEL = "gemini-nano-banana-2.1"  # 2026-10-07 社長指示: Nano Banana 2.1（最新）
+IMAGE_MODEL = "gemini-nano-banana-3"  # 2026-12-09 社長指示: Nano Banana 3（最新・10/7〜12/8 は 2.1）
 
 
 def generate_single_image(
